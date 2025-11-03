@@ -16,6 +16,7 @@ class UserSeeder extends Seeder
         User::create([
             'name' => 'Andi Saputra',
             'email' => 'andi@example.com',
+            'username' => 'AndiSaputra',
             'password' => bcrypt('password123'),
             'role' => 'customer',
         ]);
@@ -23,6 +24,7 @@ class UserSeeder extends Seeder
         User::create([
             'name' => 'Budi Santoso',
             'email' => 'budi@example.com',
+            'username' => 'BudiSantoso',
             'password' => bcrypt('password123'),
             'role' => 'customer',
         ]);
@@ -30,6 +32,7 @@ class UserSeeder extends Seeder
         User::create([
             'name' => 'Citra Dewi',
             'email' => 'citra@example.com',
+            'username' => 'CitraDewi',
             'password' => bcrypt('password123'),
             'role' => 'admin',
         ]);
@@ -37,6 +40,7 @@ class UserSeeder extends Seeder
         User::create([
             'name' => 'Dedi Pratama',
             'email' => 'dedi@example.com',
+            'username' => 'DediPratama',
             'password' => bcrypt('password123'),
             'role' => 'customer',
         ]);
@@ -44,6 +48,7 @@ class UserSeeder extends Seeder
         User::create([
             'name' => 'Eka Lestari',
             'email' => 'eka@example.com',
+            'username' => 'EkaLestari',
             'password' => bcrypt('password123'),
             'role' => 'admin',
         ]);
